@@ -25,3 +25,23 @@ This is a teaching implementation, not a standards-compliant analyzer. The fixed
 ## Check the committed benchmark
 
 Run `python verify.py` to execute the tests, regenerate the CSV and figure in a temporary directory, and compare them with the committed artifacts. No dependencies beyond Python 3.13, and it doesn't modify the checkout.
+
+## Off-nominal frequency: 312 synthetic windows
+
+![Frequency sweep showing apparent THD away from 60 Hz](frequency-sweep.svg)
+
+The monitor processes exactly 64 samples at 3840 samples/s per window. This experiment leaves that window and the analyzer unchanged. It steps the actual frequency from 57 to 63 Hz in 0.5 Hz increments, rotates the initial phase 12 ways, and repeats with and without a known 12% fifth harmonic. Both inputs are balanced by construction.
+
+| Clean input frequency | Reported phase-A THD across the sampled starts | Windows with the harmonic flag (any phase) |
+| --- | --- | --- |
+| 57 Hz | 3.87–8.58% | 12/12 |
+| 59 Hz | 1.23–2.98% | 0/12 |
+| 60 Hz | 0.00% | 0/12 |
+| 61 Hz | 1.24–3.09% | 0/12 |
+| 63 Hz | 3.97–9.51% | 12/12 |
+
+At 57 Hz the clean input also reported about **2.57% negative sequence**, even though its true negative sequence is zero. Conversely, a true 12% fifth harmonic at 63 Hz read **11.47–15.36%** as the window start varied. A fixed nominal-cycle DFT is not synchronized to these waveforms: some fundamental energy leaks into other bins and its phase estimates pick up a spurious negative-sequence component.
+
+These are **per-window** flags from independent starts, not consecutive event detections or field validation. The chart shows sampled min/max, not a continuous envelope. This experiment does not change analyzer settings or recommend any protection thresholds.
+
+Run `python frequency_sweep.py --check` to reproduce and check the [CSV](frequency-sweep.csv) and figure. Run `python verify.py` to rerun the tests and reproduce the original benchmark.

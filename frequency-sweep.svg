@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 580" role="img" aria-labelledby="title desc">
+<title id="title">What the 60 Hz monitor reports off nominal</title>
+<desc id="desc">Two plots show apparent phase-A THD for clean and 12 percent fifth-harmonic waveforms; thin whiskers show the range across the 12 window starts.</desc>
+<rect width="900" height="580" fill="#0c1820" rx="16"/>
+<g font-family="system-ui,sans-serif" fill="#d8e7ea">
+<text x="32" y="40" font-size="25" font-weight="700">When a 60 Hz window misses its mark</text>
+<text x="32" y="64" font-size="13">3840 samples/s • 12 start phases per point • phase-A THD • synthetic balanced input</text>
+<text x="76" y="112" font-size="17" font-weight="600">Clean input · actual THD is 0%</text>
+<path d="M76 284.0H860" stroke="#29424d"/>
+<text x="68" y="288.0" font-size="12" text-anchor="end">0%</text>
+<path d="M76 244.2H860" stroke="#29424d"/>
+<text x="68" y="248.2" font-size="12" text-anchor="end">2.5%</text>
+<path d="M76 204.5H860" stroke="#29424d"/>
+<text x="68" y="208.5" font-size="12" text-anchor="end">5%</text>
+<path d="M76 164.8H860" stroke="#29424d"/>
+<text x="68" y="168.8" font-size="12" text-anchor="end">7.5%</text>
+<path d="M76 125.0H860" stroke="#29424d"/>
+<text x="68" y="129.0" font-size="12" text-anchor="end">10%</text>
+<path d="M468.0 125V284" stroke="#bfd2d8" stroke-dasharray="3 6"/>
+<path d="M76 284.0H860" stroke="#8ba2a8" stroke-dasharray="5 4"/>
+<path d="M76.0 222.5V147.5m-4 0h8 M72.0 222.5h8" stroke="#57e1c2" opacity=".65"/>
+<path d="M141.3 233.6V169.0m-4 0h8 M137.3 233.6h8" stroke="#57e1c2" opacity=".65"/>
+<path d="M206.7 244.2V191.0m-4 0h8 M202.7 244.2h8" stroke="#57e1c2" opacity=".65"/>
+<path d="M272.0 254.4V213.5m-4 0h8 M268.0 254.4h8" stroke="#57e1c2" opacity=".65"/>
+<path d="M337.3 264.4V236.6m-4 0h8 M333.3 264.4h8" stroke="#57e1c2" opacity=".65"/>
+<path d="M402.7 274.2V260.1m-4 0h8 M398.7 274.2h8" stroke="#57e1c2" opacity=".65"/>
+<path d="M468.0 284.0V284.0m-4 0h8 M464.0 284.0h8" stroke="#57e1c2" opacity=".65"/>
+<path d="M533.3 274.2V259.6m-4 0h8 M529.3 274.2h8" stroke="#57e1c2" opacity=".65"/>
+<path d="M598.7 264.2V234.9m-4 0h8 M594.7 264.2h8" stroke="#57e1c2" opacity=".65"/>
+<path d="M664.0 254.0V209.8m-4 0h8 M660.0 254.0h8" stroke="#57e1c2" opacity=".65"/>
+<path d="M729.3 243.4V184.4m-4 0h8 M725.3 243.4h8" stroke="#57e1c2" opacity=".65"/>
+<path d="M794.7 232.4V158.7m-4 0h8 M790.7 232.4h8" stroke="#57e1c2" opacity=".65"/>
+<path d="M860.0 220.9V132.7m-4 0h8 M856.0 220.9h8" stroke="#57e1c2" opacity=".65"/>
+<polyline points="76.0,181.4 141.3,198.0 206.7,214.8 272.0,231.8 337.3,249.0 402.7,266.4 468.0,284.0 533.3,266.2 598.7,248.1 664.0,229.8 729.3,211.3 794.7,192.5 860.0,173.4" fill="none" stroke="#57e1c2" stroke-width="2.4"/>
+<text x="76.0" y="303" font-size="12" text-anchor="middle">57 Hz</text>
+<text x="206.7" y="303" font-size="12" text-anchor="middle">58 Hz</text>
+<text x="337.3" y="303" font-size="12" text-anchor="middle">59 Hz</text>
+<text x="468.0" y="303" font-size="12" text-anchor="middle">60 Hz</text>
+<text x="598.7" y="303" font-size="12" text-anchor="middle">61 Hz</text>
+<text x="729.3" y="303" font-size="12" text-anchor="middle">62 Hz</text>
+<text x="860.0" y="303" font-size="12" text-anchor="middle">63 Hz</text>
+<text x="76" y="338" font-size="17" font-weight="600">Fifth harmonic · actual THD is 12%</text>
+<path d="M76 510.0H860" stroke="#29424d"/>
+<text x="68" y="514.0" font-size="12" text-anchor="end">0%</text>
+<path d="M76 470.2H860" stroke="#29424d"/>
+<text x="68" y="474.2" font-size="12" text-anchor="end">6%</text>
+<path d="M76 430.5H860" stroke="#29424d"/>
+<text x="68" y="434.5" font-size="12" text-anchor="end">12%</text>
+<path d="M76 390.8H860" stroke="#29424d"/>
+<text x="68" y="394.8" font-size="12" text-anchor="end">18%</text>
+<path d="M76 351.0H860" stroke="#29424d"/>
+<text x="68" y="355.0" font-size="12" text-anchor="end">24%</text>
+<path d="M468.0 351V510" stroke="#bfd2d8" stroke-dasharray="3 6"/>
+<path d="M76 430.5H860" stroke="#8ba2a8" stroke-dasharray="5 4"/>
+<path d="M76.0 423.2V410.4m-4 0h8 M72.0 423.2h8" stroke="#ffc478" opacity=".65"/>
+<path d="M141.3 426.8V414.0m-4 0h8 M137.3 426.8h8" stroke="#ffc478" opacity=".65"/>
+<path d="M206.7 429.5V417.6m-4 0h8 M202.7 429.5h8" stroke="#ffc478" opacity=".65"/>
+<path d="M272.0 431.3V421.2m-4 0h8 M268.0 431.3h8" stroke="#ffc478" opacity=".65"/>
+<path d="M337.3 432.0V424.6m-4 0h8 M333.3 432.0h8" stroke="#ffc478" opacity=".65"/>
+<path d="M402.7 431.7V427.8m-4 0h8 M398.7 431.7h8" stroke="#ffc478" opacity=".65"/>
+<path d="M468.0 430.5V430.5m-4 0h8 M464.0 430.5h8" stroke="#ffc478" opacity=".65"/>
+<path d="M533.3 432.2V428.4m-4 0h8 M529.3 432.2h8" stroke="#ffc478" opacity=".65"/>
+<path d="M598.7 432.6V425.6m-4 0h8 M594.7 432.6h8" stroke="#ffc478" opacity=".65"/>
+<path d="M664.0 432.5V422.0m-4 0h8 M660.0 432.5h8" stroke="#ffc478" opacity=".65"/>
+<path d="M729.3 433.2V417.8m-4 0h8 M725.3 433.2h8" stroke="#ffc478" opacity=".65"/>
+<path d="M794.7 433.8V413.2m-4 0h8 M790.7 433.8h8" stroke="#ffc478" opacity=".65"/>
+<path d="M860.0 434.0V408.2m-4 0h8 M856.0 434.0h8" stroke="#ffc478" opacity=".65"/>
+<polyline points="76.0,419.2 141.3,422.4 206.7,425.2 272.0,427.5 337.3,429.1 402.7,430.2 468.0,430.5 533.3,430.1 598.7,429.1 664.0,427.3 729.3,424.7 794.7,421.6 860.0,417.7" fill="none" stroke="#ffc478" stroke-width="2.4"/>
+<text x="76.0" y="529" font-size="12" text-anchor="middle">57 Hz</text>
+<text x="206.7" y="529" font-size="12" text-anchor="middle">58 Hz</text>
+<text x="337.3" y="529" font-size="12" text-anchor="middle">59 Hz</text>
+<text x="468.0" y="529" font-size="12" text-anchor="middle">60 Hz</text>
+<text x="598.7" y="529" font-size="12" text-anchor="middle">61 Hz</text>
+<text x="729.3" y="529" font-size="12" text-anchor="middle">62 Hz</text>
+<text x="860.0" y="529" font-size="12" text-anchor="middle">63 Hz</text>
+<text x="32" y="557" font-size="13">Curve: mean. Whiskers: sampled min/max. Dashed horizontal: known input THD.</text></g></svg>
