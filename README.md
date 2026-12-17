@@ -21,3 +21,7 @@ python -m unittest -v
 The monitor uses a one-cycle rectangular window, fixed-bin RMS phasors, Fortescue components, and 2nd through 15th harmonics for THD. The event report requires at least two consecutive flagged windows. A gap in the 3840 Hz input is rejected rather than silently interpolated. Input CSV headers: `t_s,a_v,b_v,c_v`.
 
 This is a teaching implementation, not a standards-compliant analyzer. The fixed DFT bins are sensitive to off-nominal frequency and one-cycle windows smear events that begin mid-cycle. Thresholds in the code are demo settings, not protection settings.
+
+## Check the committed benchmark
+
+Run `python verify.py` to execute the tests, regenerate the CSV and figure in a temporary directory, and compare them with the committed artifacts. No dependencies beyond Python 3.13, and it doesn't modify the checkout.
